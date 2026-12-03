@@ -1,13 +1,29 @@
 {
   "expo": {
-    "name": "app-tmp",
-    "slug": "app-tmp",
+    "name": "Loop",
+    "slug": "loop",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.wuraola.loop",
+      "infoPlist": {
+        "LSApplicationQueriesSchemes": [
+          "message",
+          "googlegmail",
+          "ms-outlook",
+          "ymail",
+          "protonmail",
+          "readdle-spark"
+        ]
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -20,6 +36,24 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "scheme": "loop",
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 80,
+          "resizeMode": "contain",
+          "backgroundColor": "#FFFFFF"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Loop uses your photo library so you can pick a profile picture."
+        }
+      ]
+    ]
   }
 }
